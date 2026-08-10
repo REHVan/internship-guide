@@ -107,4 +107,3 @@ Networking to get an internship:
 
 ---
 
-If I had to start over tomorrow, this is exactly how I'd do it.
