@@ -61,49 +61,49 @@ Networking to get an internship:
 ### First Year
 
 **Daily**
-1. 1 personalized email or LinkedIn DM a day (target startups / smaller companies)
-2. 1 student org position, preferably talking to industry (connections + resume boost)
-3. 1 LeetCode problem or 1 behavioral question a day (interview prep)
+1 personalized email or LinkedIn DM a day (target startups / smaller companies)
+1 student org position, preferably talking to industry (connections + resume boost)
+1 LeetCode problem or 1 behavioral question a day (interview prep)
 
 **Semesterly**
-1. 1 hackathon a semester, including summer (projects for your resume)
-2. 1 campus career fair a semester + company office tours
+1 hackathon a semester, including summer (projects for your resume)
+1 campus career fair a semester + company office tours 
 
 ### Second Year
 
 **Daily**
-1. 1 personalized email or LinkedIn DM a day (referrals, startup / smaller-company internships)
-2. 1 student org position, preferably talking to industry (connections + resume boost)
-3. 1 LeetCode problem or 1 behavioral question a day (interview prep)
-4. Apply within 24 hours using Simplify
+1 personalized email or LinkedIn DM a day (referrals, startup / smaller-company internships)
+1 student org position, preferably talking to industry (connections + resume boost)
+1 LeetCode problem or 1 behavioral question a day (interview prep)
+Apply within 24 hours using Simplify
 
 **Semesterly**
-1. 1 campus career fair a semester + company office tours
-2. 1 hackathon a semester, including summer (projects for your resume)
+1 campus career fair a semester + company office tours
+1 hackathon a semester, including summer (projects for your resume)
 
 **Yearly**
-1. 1 conference a year
+1 conference a year
 
 ### Third Year
 
 **Daily**
-1. 1 personalized email or LinkedIn DM a day (referrals, startup / smaller-company internships)
-2. 1 student org position, preferably talking to industry (connections + resume boost)
-3. 1 LeetCode problem or 1 behavioral question a day (interview prep)
-4. Apply within 24 hours using Simplify
+1 personalized email or LinkedIn DM a day (referrals, startup / smaller-company internships)
+1 student org position, preferably talking to industry (connections + resume boost)
+1 LeetCode problem or 1 behavioral question a day (interview prep)
+Apply within 24 hours using Simplify
 
 **Semesterly**
-1. 1 campus career fair a semester + company office tours
+1 campus career fair a semester + company office tours
 
 **Yearly**
-1. 1 conference a year
+1 conference a year
 
 ### Fourth Year
 
 **Daily**
-1. 1 personalized email or LinkedIn DM a day (referrals, startup / smaller-company internships)
-2. 1 LeetCode problem, 1 behavioral question, or 1 system design question a day (interview prep)
-3. Apply within 24 hours using Simplify
+1 personalized email or LinkedIn DM a day (referrals, startup / smaller-company internships)
+1 LeetCode problem, 1 behavioral question, or 1 system design question a day (interview prep)
+Apply within 24 hours using Simplify
 
 ---
 
