@@ -56,6 +56,12 @@ Networking to get an internship:
 
 ---
 
+## Templates
+
+- [Recruiter outreach](templates/recruiter-outreach.md) — the message to send a recruiter after an info session, career fair, or office tour, once you've already applied.
+
+---
+
 ## The Full Roadmap, Year by Year
 
 ### First Year
